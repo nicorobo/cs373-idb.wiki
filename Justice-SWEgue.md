@@ -11,6 +11,8 @@ What are the use cases?
 # Design #
 API
 
+![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.png)
+
 # Tools #
 front-end
 
