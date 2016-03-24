@@ -93,6 +93,8 @@ All these endpoints return a JSON response with the following properties:
 # Tools #
 ## Front-end ##
 ### Bootstrap ###
+!(https://github.com/nickroberts404/cs373-idb/wiki/bootstrap-solid.svg)
+[Bootstrap](http://getbootstrap.com/) is an HTML, CSS, and JavaScript framework developed by Twitter used to develop a website front-end. It features ready-to-use components such as icons, navigation bars, progress bars, and media objects.
 ### JavaScript ###
 ### React ###
 
