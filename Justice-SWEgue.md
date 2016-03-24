@@ -21,7 +21,7 @@ In 2014, Marvel released an API providing access to a database composed of entit
 ## What are the use cases? ##
 The API does not provide access to the comics themselves, though images associated with entities may be included. Additionally, users are restricted to 3,000 API calls per day. Thus, the platform is best suited for applications that store data locally and do not require frequent updating.
 
-Examples of such applications include analysis of aggregate data, such as the average number of comics a particular creator contributed to per year or the average cost of a comics in a series over time, and the acquisition of metadata for library usage.
+Examples of such applications include analysis of aggregate data, such as the average number of comics a particular creator contributed to per year or the average cost of comics in a series over time, and the acquisition of metadata for library usage.
 
 # Design #
 ## API ##
