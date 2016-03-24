@@ -1,4 +1,4 @@
-Justice SWEgue implements a subset of the Marvel Comics API, providing RESTful access to a database of comics, characters, and creators.
+Justice SWEague implements a subset of the Marvel Comics API, providing RESTful access to a database of comics, characters, and creators.
 
 ## Team members ##
 Danny Chen
@@ -109,6 +109,7 @@ required and we provide no confidentiality or integrity of the data returned.
 
 [Bootstrap](http://getbootstrap.com/) is an HTML, CSS, and JavaScript framework developed by Twitter used to develop a website front-end. It features ready-to-use components such as icons, navigation bars, progress bars, and media objects.
 ### JavaScript ###
+JavaScript is an interpreted programming language used to provide dynamic behavior in web pages. The language has been standardized via the [ECMAScript](http://www.ecmascript.org/index.php) language specification.
 ### React ###
 
 ## Back-end ##
