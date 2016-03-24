@@ -90,10 +90,10 @@ All these endpoints return a JSON response with the following properties:
 
 To use our API, simply make an HTTP GET request to one of the endpoints mentioned above.  
 For example:  
-'''
+```
     Request URL: http://sweague.me/creators
     Request Method: GET
-'''
+```
 
 All client requests and server responses are sent over HTTP. Thus there is no authentication
 required and we provide no confidentiality or integrity of the data returned.
