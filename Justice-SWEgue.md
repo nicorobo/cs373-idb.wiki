@@ -92,10 +92,17 @@ All these endpoints return a JSON response with the following properties:
 
 # Tools #
 ## Front-end ##
+### Bootstrap ###
+### JavaScript ###
+### React ###
 
 ## Back-end ##
+### Flask ###
+### Python ###
+### SQLAlchemy ###
 
 ## Embedding-media services ##
+What is supposed to be here?
 
 # Hosting #
 ## How do you set up the Rackspace server? ##
