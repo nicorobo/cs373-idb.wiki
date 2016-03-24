@@ -112,8 +112,19 @@ required and we provide no confidentiality or integrity of the data returned.
 
 ## Back-end ##
 ### Flask ###
+
+Flask is a web framework written in Python. We think this is most appropriate for our application
+because it is light-weight, easy to use and deploy, and it is well supported.
+
 ### Python ###
+
+Most of our server-side logic will be implemented in Python with the help of Flask. This includes code
+to serve dynamic pages, make database requests, etc.
+
 ### SQLAlchemy ###
+
+SQLAlchemy provides a layer of abstraction between our database and our server-side application. It allows
+us to define our database models in Python.
 
 ## Embedding-media services ##
 What is supposed to be here?
