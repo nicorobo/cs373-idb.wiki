@@ -1,5 +1,5 @@
 Justice SWEgue implements a subset of the Marvel Comics API, providing RESTful access to a database of comics, characters, and creators.
-=======
+
 ## Team members ##
 Danny Chen
 
