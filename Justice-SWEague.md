@@ -94,9 +94,14 @@ For example:
 All client requests and server responses are sent over HTTP. Thus there is no authentication
 required and we provide no confidentiality or integrity of the data returned.
 
-## Model ##
+## Models ##
+
+We have distilled the data from Marvel into 3 models: Comics, Characters, and Creators. Below is a UML class diagram
+illustrating the attributes and the associations between the models:
 
 ![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.png)
+
+As you have probably noticed, the model attributes correlate directly with the JSON schemas of our endpoint responses.
 
 # Tools #
 ## Front-end ##
