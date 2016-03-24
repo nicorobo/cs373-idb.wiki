@@ -12,12 +12,13 @@ General information about project blah blah blah.
 ## API ##
 
 Our API currently consists of 6 endpoints:
+
 1. /comics
 2. /characters
 3. /creators
-4. /comics/{comic_id}
-5. /characters/{characters_id}
-6. /creatorss/{creators_id}
+4. /comics/{comic_id}1
+5. /characters/{character_id}
+6. /creators/{creator_id}
 
 ![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.png)
 
