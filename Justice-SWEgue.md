@@ -54,7 +54,7 @@ All these endpoints return a JSON response with the following properties:
 
 ### /creators/{creator_id} ###
 
-![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.pnug)
+![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.png)
 
 # Tools #
 ## Front-end ##
