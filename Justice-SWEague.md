@@ -132,9 +132,7 @@ to serve dynamic pages, make database requests, etc. We will also have Python sc
 scrape Marvel's developer API and update our database.
 
 ### SQLAlchemy ###
-
-SQLAlchemy provides a layer of abstraction between our database and our server-side application. It allows
-us to define our database models in Python.
+[SQLAlchemy](http://www.sqlalchemy.org/) is a Python abstraction tool for SQL, capable of interfacing with several SQL databases, including MySQL, PostgreSQL, and SQLite. Rather than utilizing the base layer of SQLAlchemy, we have developed a set of models of our data and their relationships via the [Object Relational Mapper (ORM)](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html).
 
 ## Embedding-media services ##
 What is supposed to be here?
