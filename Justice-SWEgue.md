@@ -98,6 +98,7 @@ For example:
 All client requests and server responses are sent over HTTP. Thus there is no authentication
 required and we provide no confidentiality or integrity of the data returned.
 
+## Model ##
 
 ![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.png)
 
@@ -113,13 +114,15 @@ required and we provide no confidentiality or integrity of the data returned.
 ## Back-end ##
 ### Flask ###
 
-Flask is a web framework written in Python. We think this is most appropriate for our application
-because it is light-weight, easy to use and deploy, and it is well supported.
+![flask_logo](http://flask.pocoo.org/static/logo/flask.svg)
+
+[Flask](http://flask.pocoo.org/) is a web framework written in Python. We think this is most appropriate for our application because it is light-weight, easy to use and deploy, and it is well supported.
 
 ### Python ###
 
 Most of our server-side logic will be implemented in Python with the help of Flask. This includes code
-to serve dynamic pages, make database requests, etc.
+to serve dynamic pages, make database requests, etc. We will also have Python scripts that will periodically
+scrape Marvel's developer API and update our database.
 
 ### SQLAlchemy ###
 
