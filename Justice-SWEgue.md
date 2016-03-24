@@ -20,6 +20,15 @@ Our API currently consists of 6 endpoints:
 5. /characters/{character_id}
 6. /creators/{creator_id}
 
+All these endpoints return a JSON response with the following properties:
+
+### /comics ###
+| Name      | Type  | Description                           |
+| --------- | ----- | ------------------------------------- |
+| comics    | array | list of all comics in our database    |
+
+
+
 ![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.png)
 
 # Tools #
