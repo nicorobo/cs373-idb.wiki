@@ -51,8 +51,27 @@ All these endpoints return a JSON response with the following properties:
 | creators          | array     | List of creators of the comic                     |
 
 ### /characters/{character_id} ###
+| Name              | Type      | Description                                       |
+| ----------------- | --------- | ------------------------------------------------- |
+| thumbnail         | string    | URL of a thumbnail image for this character       |
+| id                | number    | Character id                                      |
+| name              | string    | Character name                                    |
+| description       | string    | Description of the Character                      |
+| number_of_comics  | number    | Number of comics this character has appeared in   |
+| number_of_stories | number    | Number of Stories this character has appeared in  |
+| number_of_series  | number    | Number of series this character has appeared in   |
+| comics            | array     | List of comics this character has appeared in     |
 
 ### /creators/{creator_id} ###
+| Name              | Type      | Description                                       |
+| ----------------- | --------- | ------------------------------------------------- |
+| thumbnail         | string    | URL of a thumbnail image for this creator         |
+| id                | number    | Creator id                                        |
+| first_name        | string    | Creator's first name                              |
+| last_name         | string    | Creator's last name                               |
+| number_of_comics  | number    | Number of comics this creator has created         |
+| number_of_stories | number    | Number of stories this creator has created        |
+| comics            | array     | List of comics this creator has created           |
 
 ![yUML diagram](https://github.com/nickroberts404/cs373-idb/wiki/yUML.png)
 
