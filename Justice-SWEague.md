@@ -16,7 +16,10 @@ Nick Roberts
 ## What is the problem? ##
 Marvel Comics began over 70 years ago as Timely Comics, and since then has published comics featuring such iconic characters as Spider-Man, Hulk, Iron Man, Captain America, and the X-Men. As of 2016, there are over 8,000 characters in the Marvel library.
 
-In 2014, Marvel released an API providing access to a database composed of entities including comics, their creators, and the characters they feature.
+In 2014, Marvel released an API providing access to a database composed of entities including comics, their creators, and the characters they feature. The dataset provided by Marvel is quite comprehensive and, in our modest opinion,
+quite daunting for the casual Marvel fan. For example, Marvel provides details about stories, series, and events, which is more information than a casual user is looking for. If only there were a group of bright and young software engineers to condense this information into something a little more accessible for the typical user...
+
+Luckily, we got the idea to do just that. Our application distills the information provided by Marvel into what is really needed, namely characters, comics, and creators. Our goal is to provide a tool that can provide a complete but broad view of the Marvel Universe, one that is easy to use and accessible to users and developers alike.
 
 ## What are the use cases? ##
 The API does not provide access to the comics themselves, though images associated with entities may be included. Additionally, users are restricted to 3,000 API calls per day. Thus, the platform is best suited for applications that store data locally and do not require frequent updating.
