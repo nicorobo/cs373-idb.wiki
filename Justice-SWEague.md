@@ -44,12 +44,12 @@ We will cater to other developers as well through our API. Examples of applicati
 
 Our API currently consists of 6 endpoints:
 
-1. /comics
-2. /characters
-3. /creators
-4. /comics/{comic_id}
-5. /characters/{character_id}
-6. /creators/{creator_id}
+1. /comics - lists all comics along with their ids
+2. /characters - lists all characters along with their ids
+3. /creators - lists all creators along with their ids
+4. /comics/{comic_id} - queries details about a comic
+5. /characters/{character_id} - queries details about a character
+6. /creators/{creator_id} - queries details about a creator
 
 All these endpoints return a JSON response with the following properties:
 
@@ -114,6 +114,15 @@ For example:
     Request URL: http://sweague.me/creators
     Request Method: GET
 ```
+
+would get you a list of creators and their ids. You can then select an id {creator_id} from the list and do:
+  
+```
+    Request URL: http://sweague.me/creators/{creator_id}
+    Request Method: GET
+```
+
+which would give you details about a specific creator. Similarly, this can be done with characters and comics as well.
 
 All client requests and server responses are sent over HTTP. Thus there is no authentication
 required and we provide no confidentiality or integrity of the data returned.
