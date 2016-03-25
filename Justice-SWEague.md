@@ -17,7 +17,7 @@ Billy Ray blinked his eyes frantically as his stale sweat blurred his vision and
 
 Billy Ray angrily slung the old Spider-Man comic book he had been searching through down the ladder leading to his attic. It landed with a thwack on top of a pile of about 30 other comics. He had been at it for a while.
 
-"Where is it!?", he bellowed angrily. Billy Ray had been searching for his favorite Spider-Man storyline, but couldn't remember which issue it was in. His meticulously labeled boxes, organized by series and year, were of no direct help to him, and his long search was beginning to take its toll. The thick aroma of cardboard and blown insulation seemed to him to be driving him to the brink of madness.
+"Where is it!?", he bellowed angrily. Billy Ray had been searching for his favorite Spider-Man storyline, but could not remember which issue it was in. His meticulously labeled boxes, organized by series and year, were of no direct help to him, and his long search was beginning to take its toll. The thick aroma of cardboard and blown insulation seemed to him to be driving him to the brink of madness.
 
 Spider-Man would know what to do. This thought comforted Billy Ray, and he began singing the Spider-Man theme song to himself. Inspired by the red-and-blue clad hero, he took a leaping step to fetch his next box of comics and crashed through his ceiling's flimsy drywall, breaking both of his ankles and his jaw.
 
@@ -170,7 +170,7 @@ MySQL is one of the most popular implementations of the SQL standard. It strengt
 ### Nginx ###
 ![nginx_logo](https://assets.wp.nginx.com/wp-content/themes/nginx-theme/assets/img//logo.png)
 
-A popular web server with a lot of functionality, we are using Nginx as a load-balancer for our server-side application. It was bundled together with Corina, and it didn't require any setup or manual configuration.
+A popular web server with a lot of functionality, we are using Nginx as a load-balancer for our server-side application. It was bundled together with Corina, and it did not require any setup or manual configuration.
 
 ### Gunicorn ###
 ![gunicorn_logo](http://gunicorn.org/images/logo.jpg)
