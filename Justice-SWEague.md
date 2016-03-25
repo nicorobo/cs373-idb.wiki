@@ -3,7 +3,7 @@ Justice SWEague implements a subset of the Marvel Comics API, providing RESTful 
 ## Team members ##
 Danny Chen
 
-Benjamin Holder
+Benjamin Holder: I'm a senior studying mathematics and computer science. Prior to coming to the University of Texas, I was in the Navy for five years, stationed overseas in Japan and Qatar. I'm particularly interested in areas at the intersection of mathematics and computer science such as formal methods for software and hardware correctness and computational complexity.
 
 Nathan Hotz
 
@@ -35,7 +35,7 @@ Luckily, we got the idea to do just that. Our application distills the informati
 We provide information such as what characters are in the Marvel Universe, what comics they appear in, who contributed to a given comic, and more. We plan on providing a client application that allows users to interactively
 query our database as well as a RESTful API for developers who wish to use our data in their own server-side applications.
 
-How might a user use our client application? Imagine that Bob's favorite Marvel Superhero is Iron Man, and he would like to become the world's most knowledgeable Iron Man fan. With our interactive tool he would be a search and a few clicks away from having a complete list of all the comics Iron Man has ever starred in. Bob would then be well equipped to finish his noble task. Later on Bob may realize that the creator of Iron Man, Stan Lee, is in fact his favorite Marvel creator, and decides he wants to read other comics written by Stan Lee. He could then search for all comics and characters created by Stan Lee. Ideally, he would be able to go back and forth from characters to comics to creators and so forth.
+How might a user use our client application? Imagine that Bob's favorite Marvel Superhero is Iron Man, and he would like to become the world's most knowledgeable Iron Man fan. With our interactive tool he would be a search and a few clicks away from having a complete list of all the comics Iron Man has ever starred in, and Bob could even use it to create his own Iron Man speciality website, and people generations from now could say, "What a fine website the world's most knowledgeable Iron Man fan ran!" Bob would be well equipped to finish his noble task. Later on Bob may realize that the creator of Iron Man, Stan Lee, is in fact his favorite Marvel creator, and decides he wants to read other comics written by Stan Lee. He could then search for all comics and characters created by Stan Lee. Ideally, he would be able to go back and forth from characters to comics to creators and so forth.
 
 We will cater to other developers as well through our API. Examples of applications that can be built by other developers include analysis of aggregate data, such as the average number of comics a particular creator contributed to per year or the average cost of comics in a series over time, and the acquisition of metadata for library usage.
 
