@@ -153,6 +153,8 @@ JavaScript is an interpreted programming language used to provide dynamic behavi
 
 ### Python ###
 
+![python_logo](https://www.python.org/static/img/python-logo.png)
+
 Most of our server-side logic will be implemented in Python with the help of Flask. This includes code
 to serve dynamic pages, make database requests, etc. We will also have Python scripts that will periodically
 scrape Marvel's developer API and update our database.
@@ -161,9 +163,13 @@ scrape Marvel's developer API and update our database.
 [SQLAlchemy](http://www.sqlalchemy.org/) is a Python abstraction tool for SQL, capable of interfacing with several SQL databases, including MySQL, PostgreSQL, and SQLite. Rather than utilizing the base layer of SQLAlchemy, we have developed a set of models of our data and their relationships via the [Object Relational Mapper (ORM)](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html).
 
 ### Nginx ###
+![nginx_logo](https://assets.wp.nginx.com/wp-content/themes/nginx-theme/assets/img//logo.png)
+
 A popular web server with a lot of functionality, we are using Nginx as a load-balancer for our server-side application. It was bundled together with Corina, and it didn't require any setup or manual configuration.
 
 ### Gunicorn ###
+![gunicorn_logo](http://gunicorn.org/images/logo.jpg)
+
 Gunicorn is a web server written in Python. It is compatible with a number of web frameworks, like Flask. This module serves an integral part of our Web stack.
 
 =======
