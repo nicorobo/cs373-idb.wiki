@@ -77,6 +77,10 @@ All these endpoints return a JSON response with the following properties:
 | issue_number      | number    | Issue Number                                      |
 | description       | string    | Description of the Comic                          |
 | page_count        | number    | Comic Page Count                                  |
+| series            | string    | Series Name                                       |
+| number_of_creators| number    | Number of creators                                |
+| number_of_characters| number  | Number of characters                              |
+| number_of_stories | number    | Number of stories                                 |
 | characters        | array     | List of characters in the comic                   |
 | creators          | array     | List of creators of the comic                     |
 
@@ -88,6 +92,8 @@ All these endpoints return a JSON response with the following properties:
 | name              | string    | Character name                                    |
 | description       | string    | Description of the Character                      |
 | number_of_comics  | number    | Number of comics this character has appeared in   |
+| number_of_stories | number    | Number of stories this character has appeared in  |
+| number_of_series  | number    | Number of series this character has appeared in   |
 | comics            | array     | List of comics this character has appeared in     |
 
 ### /creators/{creator_id} ###
@@ -98,6 +104,8 @@ All these endpoints return a JSON response with the following properties:
 | first_name        | string    | Creator's first name                              |
 | last_name         | string    | Creator's last name                               |
 | number_of_comics  | number    | Number of comics this creator has created         |
+| number_of_stories | number    | Number of stories this creator has created        |
+| number_of_series  | number    | Number of series this creator has created         |
 | comics            | array     | List of comics this creator has created           |
 
 To use our API, simply make an HTTP GET request to one of the endpoints mentioned above.  
