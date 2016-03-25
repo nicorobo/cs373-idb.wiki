@@ -42,6 +42,8 @@ We will cater to other developers as well through our API. Examples of applicati
 # Design #
 ## API ##
 
+The base URL for all of our endpoints is http://api.sweague.me
+
 Our API currently consists of 6 endpoints:
 
 1. /comics - lists all comics along with their ids
