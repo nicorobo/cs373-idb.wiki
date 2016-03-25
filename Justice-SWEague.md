@@ -129,6 +129,8 @@ which would give you details about a specific creator. Similarly, this can be do
 All client requests and server responses are sent over HTTP. Thus there is no authentication
 required and we provide no confidentiality or integrity of the data returned.
 
+The Marvel Comics API unsurprisingly supports only the GET method, as does our API.
+
 ## Models ##
 
 We have distilled the data from Marvel into 3 models: Comics, Characters, and Creators. Below is a UML class diagram
