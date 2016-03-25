@@ -109,6 +109,8 @@ illustrating the attributes and the associations between the models:
 
 As you have probably noticed, the model attributes correlate directly with the JSON schemas of our endpoint responses.
 
+There is a many-to-many relationship between comics and characters as well as between comics and creators. Marvel does not have a direct relationship between creators and characters. The many-to-many relationships are managed in SQLAlchemy through a pair of association tables.
+
 # Tools #
 ## Front-end ##
 ### Bootstrap ###
