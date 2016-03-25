@@ -179,6 +179,7 @@ Gunicorn is a web server written in Python. It is compatible with a number of we
 
 =======
 ### Bash ###
+![bash logo](https://github.com/nickroberts404/cs373-idb/wiki/bash-logo-web.png)
 For this first checkpoint, we used a Bash script to scrape data from http://gateway.marvel.com. This turned out to be
 less straightforward than anticipated because Marvel implemented their own authentication scheme. Only requests with
 a valid public/private key pair and a correct hash of aforementioned keys + a timestamp will be serviced. Since this is a bit more involved than a normal HTTP GET request, we used a script to handle all the mundane details with keys and hashing. Eventually we hope to phase out the use of this script and instead use scripts written in Python, which will be more appropriate once we have a working database.
