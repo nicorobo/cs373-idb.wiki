@@ -21,9 +21,13 @@ In 2014, Marvel released an API providing access to a database composed of entit
 Luckily, we got the idea to do just that. Our application distills the information provided by Marvel into what is really needed, namely characters, comics, and creators. Our goal is to provide a tool that can provide a complete but broad view of the Marvel Universe, one that is easy to use and accessible to users and developers alike.
 
 ## What are the use cases? ##
-The API does not provide access to the comics themselves, though URLs to images associated with entities may be included. Additionally, Marvel currently restricts the users of its API to 3,000 calls per day. Thus, the platform is best suited for applications that store data locally and do not require frequent updating.
 
-Examples of such applications include analysis of aggregate data, such as the average number of comics a particular creator contributed to per year or the average cost of comics in a series over time, and the acquisition of metadata for library usage.
+We provide information such as what characters are in the Marvel Universe, what comics they appear in, who contributed to a given comic, and more. We plan on providing a client application that allows users to interactively
+query our database as well as a RESTful API for developers who wish to use our data in their own server-side applications.
+
+How might a user use our client application? Imagine that Bob's favorite Marvel Superhero is Iron Man, and he would like to become the world's most knowledgeable Iron Man fan. With our interactive tool he would be a search and a few clicks away from having a complete list of all the comics Iron Man has ever starred in. Bob would then be well equipped to finish his noble task. Later on Bob may realize that the creator of Iron Man, Stan Lee, is in fact his favorite Marvel creator, and decides he wants to read other comics written by Stan Lee. He could then search for all comics and characters created by Stan Lee. Ideally, he would be able to go back and forth from characters to comics to creators and so forth.
+
+We will cater to other developers as well through our API. Examples of applications that can be built by other developers include analysis of aggregate data, such as the average number of comics a particular creator contributed to per year or the average cost of comics in a series over time, and the acquisition of metadata for library usage.
 
 # Design #
 ## API ##
