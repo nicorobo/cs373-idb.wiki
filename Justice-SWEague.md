@@ -160,6 +160,12 @@ scrape Marvel's developer API and update our database.
 ### SQLAlchemy ###
 [SQLAlchemy](http://www.sqlalchemy.org/) is a Python abstraction tool for SQL, capable of interfacing with several SQL databases, including MySQL, PostgreSQL, and SQLite. Rather than utilizing the base layer of SQLAlchemy, we have developed a set of models of our data and their relationships via the [Object Relational Mapper (ORM)](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html).
 
+### Nginx ###
+A popular web server with a lot of functionality, we are using Nginx as a load-balancer for our server-side application. It was bundled together with Corina, and it didn't require any setup or manual configuration.
+
+### Gunicorn ###
+Gunicorn is a web server written in Python. It is compatible with a number of web frameworks, like Flask. This module serves an integral part of our Web stack.
+
 =======
 ### Bash ###
 For this first checkpoint, we used a Bash script to scrape data from http://gateway.marvel.com. This turned out to be
