@@ -13,6 +13,16 @@ Nick Roberts
 
 # Introduction #
 
+Billy Ray blinked his eyes frantically as his stale sweat blurred his vision and seeped into his dust-covered t-shirt. An overturned, oil-stained box formerly filled with comic books lay on a plank of wood spanning his ceiling joists. About half a dozen other boxes were stacked next to it.
+
+Billy Ray angrily slung the old Spider-Man comic book he had been searching through down the ladder leading to his attic. It landed with a thwack on top of a pile of about 30 other comics. He had been at it for a while.
+
+"Where is it!?", he bellowed angrily. Billy Ray had been searching for his favorite Spider-Man storyline, but couldn't remember which issue it was in. His meticulously labeled boxes, organized by series and year, were of no direct help to him, and his long search was beginning to take its toll. The thick aroma of cardboard and blown insulation seemed to him to be driving him to the brink of madness.
+
+Spider-Man would know what to do. This thought comforted Billy Ray, and he began singing the Spider-Man theme song to himself. Inspired by the red-and-blue clad hero, he took a leaping step to fetch his next box of comics and crashed through his ceiling's flimsy drywall, breaking both of his ankles and his jaw.
+
+If only Billy Ray had a better way....
+
 ## What is the problem? ##
 Marvel Comics began over 70 years ago as Timely Comics, and since then has published comics featuring such iconic characters as Spider-Man, Hulk, Iron Man, Captain America, and the X-Men. As of 2016, there are over 8,000 characters in the Marvel library.
 
@@ -131,7 +141,7 @@ JavaScript is an interpreted programming language used to provide dynamic behavi
 
 ![flask_logo](http://flask.pocoo.org/static/logo/flask.svg)
 
-[Flask](http://flask.pocoo.org/) is a web framework written in Python. We think this is most appropriate for our application because it is light-weight, easy to use and deploy, and it is well supported.
+[Flask](http://flask.pocoo.org/) is a web framework written in Python. We think this is most appropriate for our application because it is light-weight, easy to use and deploy, and it is well supported, which is convenient since Flask happens to be required for this project.
 
 ### Python ###
 
@@ -141,9 +151,6 @@ scrape Marvel's developer API and update our database.
 
 ### SQLAlchemy ###
 [SQLAlchemy](http://www.sqlalchemy.org/) is a Python abstraction tool for SQL, capable of interfacing with several SQL databases, including MySQL, PostgreSQL, and SQLite. Rather than utilizing the base layer of SQLAlchemy, we have developed a set of models of our data and their relationships via the [Object Relational Mapper (ORM)](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html).
-
-## Embedding-media services ##
-What is supposed to be here?
 
 # Hosting #
 ## How do you set up the Rackspace server? ##
