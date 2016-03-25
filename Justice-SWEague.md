@@ -1,9 +1,9 @@
 Justice SWEague implements a subset of the Marvel Comics API, providing RESTful access to a database of comics, characters, and creators.
 
 ## Team members ##
-Danny Chen
+**Danny Chen** - I am a senior Computer Science student at UT Austin. Programming is something I'm rather passionate about, despite the fact thatI was only exposed to this discipline in college. I like to spend my time tinkering with C programming, which more often than not ends in frustration and failure. Another favorite pastime of mine is working on Bash scripts that end up taking more time and effort than just manually doing what I was originally intending to do. My strengths include C, Bash, and familiarity with Linux in general. My pet peeves (others might call them weaknesses) include poorly defined specs and protocols, reading code written in dynamically or weakly typed languages, and undefined behavior. I generally prefer working on back-end code, but I do have some experience with Javascript and client-side applications. This summer I will start working full-time at Amazon.
 
-Benjamin Holder: I'm a senior studying mathematics and computer science. Prior to coming to the University of Texas, I was in the Navy for five years, stationed overseas in Japan and Qatar. I'm particularly interested in areas at the intersection of mathematics and computer science such as formal methods for software and hardware correctness and computational complexity.
+**Benjamin Holder** - I'm a senior studying mathematics and computer science. Prior to coming to the University of Texas, I was in the Navy for five years, stationed overseas in Japan and Qatar. I'm particularly interested in areas at the intersection of mathematics and computer science such as formal methods for software and hardware correctness and computational complexity.
 
 Nathan Hotz
 
