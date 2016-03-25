@@ -155,12 +155,15 @@ JavaScript is an interpreted programming language used to provide dynamic behavi
 
 ![python_logo](https://www.python.org/static/img/python-logo.png)
 
-Most of our server-side logic will be implemented in Python with the help of Flask. This includes code
+Python is a high-level dynamically-typed language. Most of our server-side logic will be implemented in Python with the help of Flask. This includes code
 to serve dynamic pages, make database requests, etc. We will also have Python scripts that will periodically
 scrape Marvel's developer API and update our database.
 
 ### SQLAlchemy ###
 [SQLAlchemy](http://www.sqlalchemy.org/) is a Python abstraction tool for SQL, capable of interfacing with several SQL databases, including MySQL, PostgreSQL, and SQLite. Rather than utilizing the base layer of SQLAlchemy, we have developed a set of models of our data and their relationships via the [Object Relational Mapper (ORM)](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html).
+
+### MySQL ###
+MySQL is one of the most popular implementations of the SQL standard. It strengths include scalability, performance, and ease of use. It is particularly suited towards web applications, and we have decided that its weaknesses (failure to fully implement the SQL standard, data integrity, concurrent read-writes) are not very relevant to our project. Thus, it is our database of choice.
 
 ### Nginx ###
 ![nginx_logo](https://assets.wp.nginx.com/wp-content/themes/nginx-theme/assets/img//logo.png)
