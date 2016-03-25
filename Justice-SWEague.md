@@ -142,6 +142,11 @@ scrape Marvel's developer API and update our database.
 ### SQLAlchemy ###
 [SQLAlchemy](http://www.sqlalchemy.org/) is a Python abstraction tool for SQL, capable of interfacing with several SQL databases, including MySQL, PostgreSQL, and SQLite. Rather than utilizing the base layer of SQLAlchemy, we have developed a set of models of our data and their relationships via the [Object Relational Mapper (ORM)](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html).
 
+### Bash ###
+For this first checkpoint, we used a Bash script to scrape data from http://gateway.marvel.com. This turned out to be
+less straightforward than anticipated because Marvel implemented their own authentication scheme. Only requests with
+a valid public/private key pair and a correct hash of aforementioned keys + a timestamp will be serviced. Since this is a bit more involved than a normal HTTP GET request, we used a script to handle all the mundane details with keys and hashing. Eventually we hope to phase out the use of this script and instead use scripts written in Python, which will be more appropriate once we have a working database.
+
 ## Embedding-media services ##
 What is supposed to be here?
 
