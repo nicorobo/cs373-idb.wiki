@@ -5,11 +5,11 @@ Justice SWEague implements a subset of the Marvel Comics API, providing RESTful 
 
 **Benjamin Holder** - I'm a senior studying mathematics and computer science. Prior to coming to the University of Texas, I was in the Navy for five years, stationed overseas in Japan and Qatar. I'm particularly interested in areas at the intersection of mathematics and computer science such as formal methods for software and hardware correctness and computational complexity.
 
-Nathan Hotz
+**Nathan Hotz** - Despite that I dislike hot weather, I was born an Austinite. I attended Patton Elementary, Clint Small Middle School, and S. F. Austin High School. I was a member of Boy Scout Troop 448, in which I achieved Eagle Rank. My eagle project was to design and build a rainwater collection system for Clint Small Middle school. While in middle and early high school, I passed time by creating games on the RPG Maker 2000. I began experimenting with C++ in my late high school years before attending the University of Texas at Austin. My interests include intelligence, physics, and philosophy.
 
-Leslie Rice
+**Leslie Rice** - I'm a senior CS and mathematics double major at the University of Texas at Austin. I've lived in Austin for almost all of my life -- still not tired of it. This semester I'm a TA for the operating systems class. I've enjoyed working on data science and web dev projects in the past.
 
-Nick Roberts
+**Nick Roberts** - I'm a senior with a passion for web development and the outdoors. I hope to merge the two and create tech for outdoor enthusiasts. I grew up in a suburb just North of Austin called Cedar Park. In my free time I climb and work on personal projects, and I'm excited to pursue these both after graduation!
 
 # Introduction #
 
