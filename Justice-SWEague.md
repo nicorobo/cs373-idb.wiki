@@ -17,7 +17,7 @@ Billy Ray blinked his eyes frantically as his stale sweat blurred his vision and
 
 Billy Ray angrily slung the old Spider-Man comic book he had been searching through down the ladder leading to his attic. It landed with a thwack on top of a pile of about 30 other comics. He had been at it for a while.
 
-"Where is it!?", he bellowed angrily. Billy Ray had been searching for his favorite Spider-Man storyline, but couldn't remember which issue it was in. His meticulously labeled boxes, organized by series and year, were of no direct help to him, and his long search was beginning to take its toll. The thick aroma of cardboard and blown insulation seemed to him to be driving him to the brink of madness.
+"Where is it!?", he bellowed angrily. Billy Ray had been searching for his favorite Spider-Man storyline, but could not remember which issue it was in. His meticulously labeled boxes, organized by series and year, were of no direct help to him, and his long search was beginning to take its toll. The thick aroma of cardboard and blown insulation seemed to him to be driving him to the brink of madness.
 
 Spider-Man would know what to do. This thought comforted Billy Ray, and he began singing the Spider-Man theme song to himself. Inspired by the red-and-blue clad hero, he took a leaping step to fetch his next box of comics and crashed through his ceiling's flimsy drywall, breaking both of his ankles and his jaw.
 
@@ -163,12 +163,14 @@ scrape Marvel's developer API and update our database.
 [SQLAlchemy](http://www.sqlalchemy.org/) is a Python abstraction tool for SQL, capable of interfacing with several SQL databases, including MySQL, PostgreSQL, and SQLite. Rather than utilizing the base layer of SQLAlchemy, we have developed a set of models of our data and their relationships via the [Object Relational Mapper (ORM)](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html).
 
 ### MySQL ###
+![mysql_logo](https://www.mysql.com/common/logos/logo-mysql-170x115.png)
+
 MySQL is one of the most popular implementations of the SQL standard. It strengths include scalability, performance, and ease of use. It is particularly suited towards web applications, and we have decided that its weaknesses (failure to fully implement the SQL standard, data integrity, concurrent read-writes) are not very relevant to our project. Thus, it is our database of choice.
 
 ### Nginx ###
 ![nginx_logo](https://assets.wp.nginx.com/wp-content/themes/nginx-theme/assets/img//logo.png)
 
-A popular web server with a lot of functionality, we are using Nginx as a load-balancer for our server-side application. It was bundled together with Corina, and it didn't require any setup or manual configuration.
+A popular web server with a lot of functionality, we are using Nginx as a load-balancer for our server-side application. It was bundled together with Corina, and it did not require any setup or manual configuration.
 
 ### Gunicorn ###
 ![gunicorn_logo](http://gunicorn.org/images/logo.jpg)
