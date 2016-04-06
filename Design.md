@@ -1,7 +1,7 @@
 # Design #
 ## API ##
 
-The base URL for all of our endpoints is http://api.sweague.me
+The base URL for all of our endpoints is http://sweague.me/api
 
 Our API currently consists of 6 endpoints:
 
