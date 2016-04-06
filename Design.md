@@ -8,9 +8,9 @@ Our API currently consists of 6 endpoints:
 1. /comics - lists all comics along with their ids
 2. /characters - lists all characters along with their ids
 3. /creators - lists all creators along with their ids
-4. /comics/{comic_id} - queries details about a comic
-5. /characters/{character_id} - queries details about a character
-6. /creators/{creator_id} - queries details about a creator
+4. /comic/{comic_id} - queries details about a comic
+5. /character/{character_id} - queries details about a character
+6. /creator/{creator_id} - queries details about a creator
 
 All these endpoints return a JSON response with the following properties:
 
@@ -29,7 +29,7 @@ All these endpoints return a JSON response with the following properties:
 | --------- | ----- | ------------------------------------- |
 | creators  | array | list of all creators in our database  |
 
-### /comics/{comic_id} ###
+### /comic/{comic_id} ###
 | Name              | Type      | Description                                       |
 | ----------------- | --------- | ------------------------------------------------- |
 | thumbnail         | string    | URL of a thumbnail image for this comic           |
@@ -45,7 +45,7 @@ All these endpoints return a JSON response with the following properties:
 | characters        | array     | List of characters in the comic                   |
 | creators          | array     | List of creators of the comic                     |
 
-### /characters/{character_id} ###
+### /character/{character_id} ###
 | Name              | Type      | Description                                       |
 | ----------------- | --------- | ------------------------------------------------- |
 | thumbnail         | string    | URL of a thumbnail image for this character       |
@@ -57,7 +57,7 @@ All these endpoints return a JSON response with the following properties:
 | number_of_series  | number    | Number of series this character has appeared in   |
 | comics            | array     | List of comics this character has appeared in     |
 
-### /creators/{creator_id} ###
+### /creator/{creator_id} ###
 | Name              | Type      | Description                                       |
 | ----------------- | --------- | ------------------------------------------------- |
 | thumbnail         | string    | URL of a thumbnail image for this creator         |
@@ -72,14 +72,14 @@ All these endpoints return a JSON response with the following properties:
 To use our API, simply make an HTTP GET request to one of the endpoints mentioned above.  
 For example:  
 ```
-    Request URL: http://sweague.me/creators
+    Request URL: http://sweague.me/api/creators
     Request Method: GET
 ```
 
 would get you a list of creators and their ids. You can then select an id {creator_id} from the list and do:
   
 ```
-    Request URL: http://sweague.me/creators/{creator_id}
+    Request URL: http://sweague.me/api/creator/{creator_id}
     Request Method: GET
 ```
 
