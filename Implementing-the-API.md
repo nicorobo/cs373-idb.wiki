@@ -1,1 +1,1 @@
-Write about implementing the API here. 
+We implemented the API using Flask to return data from our database. 
