@@ -1,1 +1,12 @@
-Welcome to the cs373-idb wiki!
+[Justice SWEague](http://sweague.me) implements a subset of the Marvel Comics API, providing RESTful access to a database of comics, characters, and creators.
+
+## Team members ##
+**Danny Chen** - I am a senior Computer Science student at UT Austin. Programming is something I'm rather passionate about, despite the fact thatI was only exposed to this discipline in college. I like to spend my time tinkering with C programming, which more often than not ends in frustration and failure. Another favorite pastime of mine is working on Bash scripts that end up taking more time and effort than just manually doing what I was originally intending to do. My strengths include C, Bash, and familiarity with Linux in general. My pet peeves (others might call them weaknesses) include poorly defined specs and protocols, reading code written in dynamically or weakly typed languages, and undefined behavior. I generally prefer working on back-end code, but I do have some experience with Javascript and client-side applications. This summer I will start working full-time at Amazon.
+
+**Benjamin Holder** - I'm a senior studying mathematics and computer science. Prior to coming to the University of Texas, I was in the Navy for five years, stationed overseas in Japan and Qatar. I'm particularly interested in areas at the intersection of mathematics and computer science such as formal methods for software and hardware correctness and computational complexity.
+
+**Nathan Hotz** - Despite that I dislike hot weather, I was born an Austinite. I attended Patton Elementary, Clint Small Middle School, and S. F. Austin High School. I was a member of Boy Scout Troop 448, in which I achieved Eagle Rank. My eagle project was to design and build a rainwater collection system for Clint Small Middle school. While in middle and early high school, I passed time by creating games on the RPG Maker 2000. I began experimenting with C++ in my late high school years before attending the University of Texas at Austin. My interests include intelligence, physics, and philosophy.
+
+**Leslie Rice** - I'm a senior CS and mathematics double major at the University of Texas at Austin. I've lived in Austin for almost all of my life -- still not tired of it. This semester I'm a TA for the operating systems class. I've enjoyed working on data science and web dev projects in the past.
+
+**Nick Roberts** - I'm a senior with a passion for web development and the outdoors. I hope to merge the two and create tech for outdoor enthusiasts. I grew up in a suburb just North of Austin called Cedar Park. In my free time I climb and work on personal projects, and I'm excited to pursue these both after graduation!
