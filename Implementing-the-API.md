@@ -11,15 +11,23 @@ We implemented the API using Flask to return data from our database. In <code>ap
         'number_of_series': character.number_of_series
     }</code></pre>
 
-Thus, in order to return JSON data of all of the Character objects in our database, we have the following:
+Thus, in order to return JSON data of all of the Character objects in our database, or a certain slice of the Character objects, we have the following:
 <pre><code>@app.route('/api/characters', methods=["GET"])
 def characters():
-    return jsonify({'characters': list(map(mapper.character_to_dict, Character.query.all()))})</code></pre>
+    offset = request.args.get('offset')
+    limit = request.args.get('limit')
+    count = db.session.query(func.count(Character.id))
+    count = count.scalar()
+    if offset and limit:
+        offset = int(offset)
+        limit = int(limit)
+        return jsonify({'characters': list(map(mapper.character_to_dict, Character.query.slice(offset, offset+limit))), 'count': count})
+    else:
+        return jsonify({'characters': list(map(mapper.character_to_dict, Character.query.all())), 'count': count})</code></pre>
 
 Similarly, in <code>app.py</code>, we have the function <code>character</code> that is associated with the <code>api/characters/\<character_id\></code> URI, that returns JSON data for a character with a particular character id. We have the following in <code>mapper.py</code>:
 
-<pre><code>
-def character_detail_to_dict(character):
+<pre><code>def character_detail_to_dict(character):
     return {
         'id': character.id,
         'thumbnail': character.thumbnail,
