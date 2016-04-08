@@ -13,6 +13,8 @@ We decided to build our front-end app using [React](https://facebook.github.io/r
 
 *Google has recently explained that it loads pages in a headless browser before crawling to allow apps a chance to render.*
 
+Ideally, we would create something called an *isomorphic* app, or an app that can run both client-side and server-side, allowing code to be shared across the two. React allows for this, but because our backend needed to be written in Python, we didn't use it.
+
 ###Tools Used: 
 * **[React](https://facebook.github.io/react/)**: Our front-end framework.
 * **[React-Router](https://github.com/reactjs/react-router/)**: A routing solution for React.
