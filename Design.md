@@ -1,6 +1,8 @@
 # Design #
 ## API ##
 
+[Check out our APIary docs!](http://docs.justicesweague.apiary.io/#)
+
 The base URL for all of our endpoints is http://sweague.me/api
 
 Our API currently consists of 6 endpoints:
