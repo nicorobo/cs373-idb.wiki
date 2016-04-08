@@ -20,16 +20,19 @@ All these endpoints return a JSON response with the following properties:
 | Name      | Type  | Description                           |
 | --------- | ----- | ------------------------------------- |
 | comics    | array | list of all comics in our database    |
+| count     | number| total number of results               |
 
 ### /characters ###
 | Name          | Type  | Description                               |
 | ------------- | ----- | ----------------------------------------- |
 | characters    | array | list of all characters in our database    |
+| count     | number| total number of results               |
 
 ### /creators ###
 | Name      | Type  | Description                           |
 | --------- | ----- | ------------------------------------- |
 | creators  | array | list of all creators in our database  |
+| count     | number| total number of results               |
 
 ### /comic/{comic_id} ###
 | Name              | Type      | Description                                       |
