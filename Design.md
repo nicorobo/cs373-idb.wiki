@@ -13,6 +13,7 @@ Our API currently consists of 6 endpoints:
 4. /comic/{comic_id} - queries details about a comic
 5. /character/{character_id} - queries details about a character
 6. /creator/{creator_id} - queries details about a creator
+7. /search/{search_terms} - matches all comics, characters, and creators based on search terms
 
 All these endpoints return a JSON response with the following properties:
 
@@ -73,6 +74,18 @@ All these endpoints return a JSON response with the following properties:
 | number_of_stories | number    | Number of stories this creator has created        |
 | number_of_series  | number    | Number of series this creator has created         |
 | comics            | array     | List of comics this creator has created           |
+
+### /search/{search_terms} ###
+|Name               | Type      | Description                                       |
+| ----------------- | --------- | ------------------------------------------------- |
+| characters_and    | array     | array of characters matching all the search terms |
+| characters_or     | array     | array of characters matching one or more search terms |
+| comics_and        | array     | array of comics matching all the search terms |
+| comics_or         | array     | array of comics matching one or more search terms |
+| creators_and      | array     | array of creators matching all the search terms |
+| creators_or       | array     | array of creators matching one or more search terms |
+
+See the APIary docs for more detailed schemas of the JSON responses.
 
 To use our API, simply make an HTTP GET request to one of the endpoints mentioned above.  
 For example:  
