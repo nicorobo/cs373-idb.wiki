@@ -1,4 +1,4 @@
-Lorem ipsum
+For our planning poker session, we used [PlanIT Poker](http://www.planitpoker.com/).
 
 #Estimates#
 |  #  | Description                                                     | Danny | Ben | Leslie | Nathan | Nick |
@@ -13,3 +13,55 @@ Lorem ipsum
 |  8  | As a user, I want to discover related comics, characters, and creators when reading about a subject. | 20 | 20 | 5 | 8 | 10 |
 |  9  | As a user, I want to be able to filter the content using keywords so I don't have to scroll too much. | 20 | 5 | 40 | 5 | 40 |
 |  10 | As a user, I want to sort information by name, title, and other attributes. | 2 | 2 | 40 | 8 | 10 |
+
+# Implementation #
+
+## As a developer, I want the API to be well documented, so I don't have to spend much time figuring out how to use it. ##
+> Estimate: Coffee
+>
+> Implementation Time: 3
+
+## As a user, I want my search term to be highlighted in the results, so I can better understand its context. ##
+> Estimate: 20
+>
+> Implementation Time: 6
+
+## As a user, I would like the website to work well on my phone because I always need Marvel information when I'm away from the computer. ##
+> Estimate: 40
+>
+> Implementation Time: 10.5
+
+## As a user, I would like information displayed in an easy to navigate way, so I can quickly find interesting content. ##
+> Estimate: 13
+>
+> Implementation Time: 13
+
+## As a developer, I want an easy to consume RESTful API so I can implement Marvel information into my own website. ##
+> Estimate: 8
+>
+> Implementation Time: 10
+
+## As a user, I don't want to see all of the results on the same page, because it would be overwhelming. ##
+> Estimate: 40
+>
+> Implementation Time: 8.5
+
+## As a user, I want to learn more about the team that built this website so I can consider them for future work. ##
+> Estimate: 1
+>
+> Implementation Time: 1.5
+
+## As a user, I want to discover related comics, characters, and creators when reading about a subject. ##
+> Estimate: 20
+>
+> Implementation Time: 3
+
+## As a user, I want to be able to filter the content using keywords so I don't have to scroll too much. ##
+> Estimate: 5
+>
+> Implementation Time: 4.5
+
+## As a user, I want to sort information by name, title, and other attributes. ##
+> Estimate: 2
+>
+> Implementation Time: 9
