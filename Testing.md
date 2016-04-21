@@ -25,4 +25,4 @@ By defining tearDown() and setUp(), we can create a brand new database instance 
 [![Build Status](https://travis-ci.org/nickroberts404/cs373-idb.svg?branch=master)](https://travis-ci.org/nickroberts404/cs373-idb)
 
 #Running our Tests#
-You can run our tests anytime from our website. There is a button called "Run Unit Tests" on our [about page](http://sweague.me/about).
+You can run our tests anytime from our website via the button called "Run Unit Tests" on our [about page](http://sweague.me/about).
