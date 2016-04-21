@@ -31,6 +31,8 @@ For our planning poker session, we used [PlanIT Poker](http://www.planitpoker.co
 >
 > Implementation Time: 10.5
 
+We initially experienced some difficulty with the website rendering properly on WebKit-based browsers because they did not fully support the most recent version of ECMAScript. The pages simply did not render at all. After some tweaking of the front-end tools, everything went smoothly.
+
 ## As a user, I would like information displayed in an easy to navigate way, so I can quickly find interesting content. ##
 > Estimate: 13
 >
@@ -40,6 +42,8 @@ For our planning poker session, we used [PlanIT Poker](http://www.planitpoker.co
 > Estimate: 8
 >
 > Implementation Time: 10
+
+A next step on the implementation of the API would be to introduce a rate limiting scheme to mitigate potential abuse of the system.
 
 ## As a user, I don't want to see all of the results on the same page, because it would be overwhelming. ##
 > Estimate: 40
