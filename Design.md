@@ -129,4 +129,4 @@ We added a search capability to allow users to search through our database. The 
 
 However, we include all of the possible attributes for each model. 
 
-In order to contextualize the results, we used ReactJS to highlight search terms. We made a component in <code>text.js</code> that takes parameters <code>name</code> (attribute text that we need to style to highlight search terms), <code>query</code> (the search term), <code>attr</code> (the model attribute). 
+In order to contextualize the results, we used ReactJS to highlight search terms. We made a component in <code>text.js</code> that takes parameters <code>name</code> (attribute text that we need to style to highlight search terms), <code>query</code> (the search term), <code>attr</code> (the model attribute). This allows us to search through <code>name</code> for each <code>query</code> and add the <code>result</code> class (which adds bold and background color) to certain words. 
