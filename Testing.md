@@ -1,1 +1,21 @@
 #Testing#
+The goal of our unit tests is to test how we interact with our database, specifically through our API calls. To do this we make a mock database that uses the same exact model as our production database. To accomplish this, we use an extension of flask called Flask-Testing. This module provides its own class called TestCase, that our unit test class extends.
+
+
+    from flask.ext.testing import TestCase
+    from myapp import create_app, db
+
+    class MyTest(TestCase):
+        SQLALCHEMY_DATABASE_URI = "sqlite://"
+        TESTING = True
+
+        def create_app(self):
+            # pass in test configuration
+            return create_app(self)
+
+        def setUp(self):
+            db.create_all()
+
+        def tearDown(self):
+            db.session.remove()
+            db.drop_all()
