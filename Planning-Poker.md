@@ -1,1 +1,15 @@
 Lorem ipsum
+
+#Estimates#
+|  #  | Description                                                     | Danny | Ben | Leslie | Nathan | Nick |
+| --- | --------------------------------------------------------------- | ----- | --- | ------ | ------ | ---- |
+|  1  | As a developer, I want the API to be well documented, so I don't have to spend much time figuring out how to use it.  | 8     | 5   | Coffee | 2      | 5    |
+|  2  | As a user, I want my search term to be highlighted in the results, so I can better understand its context.| 20 | 2 | 20 | 5 | 13 | 
+|  3  | As a user, I would like the website to work well on my phone because I always need Marvel information when I'm away from the computer. | 40 | 5 | 3 | 40 | 20 |
+|  4  | As a user, I would like information displayed in an easy to navigate way, so I can quickly find interesting content. | 13 | 3 | 8 | 5 | 10 |
+|  5  | As a developer, I want an easy to consume RESTful API so I can implement Marvel information into my own website. | 3 | 8 | 8 | 8 | 10 |
+|  6  | As a user, I don't want to see all of the results on the same page, because it would be overwhelming. | 3 | 2 | 40 | 20 | 40 |
+|  7  | As a user, I want to learn more about the team that built this website so I can consider them for future work. | 1 | 1 | 0.5 | 2 | 1 |
+|  8  | As a user, I want to discover related comics, characters, and creators when reading about a subject. | 20 | 20 | 5 | 8 | 10 |
+|  9  | As a user, I want to be able to filter the content using keywords so I don't have to scroll too much. | 20 | 5 | 40 | 5 | 40 |
+|  10 | As a user, I want to sort information by name, title, and other attributes. | 2 | 2 | 40 | 8 | 10 |
