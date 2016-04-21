@@ -105,3 +105,13 @@ illustrating the attributes and the associations between the models:
 As you have probably noticed, the model attributes correlate directly with the JSON schemas of our endpoint responses.
 
 There is a many-to-many relationship between comics and characters as well as between comics and creators. Marvel does not have a direct relationship between creators and characters. The many-to-many relationships are managed in SQLAlchemy through a pair of association tables.
+
+## Search Capability ##
+
+We added a search capability to allow users to search through our database. The result of the search is a list of links to comics, characters, and/or creators. With multi-word search, "and" results come before "or" results. We implemented this by making a call to our API <code>/api/search/search-term</code>. We search through our database for Character, Comic, and/or Creator attributes that contain the search term. If there are multiple words in the search term, we search for "and" results by searching for the entire search term, and "or" results by searching for individual words. We make use of SQLAlchemy's <code>or_</code> and <code>and_</code>. An example is as follows:
+
+<code>Character.query.filter(or_(Character.name.contains(search_term), Character.id.contains(search_term))).all()</code>
+
+<code>Character.query.filter(and_(or_(*[or_(Character.name.contains(term), Character.id.contains(term)) for term in search_terms])), and_(Character.name.contains(search_term)==False, Character.id.contains(search_term)==False).all()</code>
+
+However, we include all of the possible attributes for each model. 
