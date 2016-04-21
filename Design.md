@@ -128,3 +128,5 @@ We added a search capability to allow users to search through our database. The 
 <code>Character.query.filter(and_(or_(*[or_(Character.name.contains(term), Character.id.contains(term)) for term in search_terms])), and_(Character.name.contains(search_term)==False, Character.id.contains(search_term)==False).all()</code>
 
 However, we include all of the possible attributes for each model. 
+
+In order to contextualize the results, we used ReactJS to highlight search terms. We made a component in <code>text.js</code> that takes parameters <code>name</code> (attribute text that we need to style to highlight search terms), <code>query</code> (the search term), <code>attr</code> (the model attribute). 
