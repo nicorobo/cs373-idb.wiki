@@ -1,5 +1,9 @@
 For our planning poker session, we used [PlanIT Poker](http://www.planitpoker.com/).
 
+The purpose of planning poker is an exercise designed to develop a team's ability to judge the difficulty of a task. The procedure starts with team members creating "stories", or minor tasks to complete. For any given story, each team member will estimate a difficulty value on a fibonacci-based scale. The difficulty estimate is only intended to give other group members an idea of how difficult the voter believes the question to be, and the scale of the answer is arbitrary. The goal of the exercise is that after enough iterations, the team will become better at giving estimates that correspond to the time it takes to complete a given task, and that the team will collectively become more consistent in their estimates, between individuals.
+
+In this particular instance, our team picked stories related to our current project, so that we could quickly see if our estimates correspond to how hard it was to implement the stories in question. We chose ten stories related to the third phase of implementing our Justice SWEague website, and each gave estimates on how difficult we thought the problem was. The results are as follows:
+
 #Estimates#
 |  #  | Description                                                     | Danny | Ben | Leslie | Nathan | Nick |
 | --- | --------------------------------------------------------------- | ----- | --- | ------ | ------ | ---- |
